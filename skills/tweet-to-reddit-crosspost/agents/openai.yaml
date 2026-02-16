@@ -1,0 +1,3 @@
+display_name: Tweet to Reddit Crosspost
+short_description: Turn tweet links into relevant Reddit posts
+default_prompt: Convert a tweet URL into a subreddit recommendation and proposed Reddit post, then publish only after explicit approval.
